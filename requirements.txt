@@ -1,0 +1,10 @@
+numpy>=1.26,<2
+pandas
+scikit-learn
+matplotlib
+emoji
+umap-learn
+tensorflow>=2.16
+keras>=3
+datasets
+jupyterlab
